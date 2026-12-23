@@ -15,7 +15,9 @@ The dashboard is designed to help stakeholders understand business performance, 
 [📊 View / Download the Power BI Project](https://drive.google.com/file/d/15Df-EO1qpW3PQQZZCkclfL_2I-3v0yUw/view?usp=sharing)
 
 *Note: The PBIX file is hosted on Google Drive because of GitHub's standard file upload size limit.*
+## Dashboard Preview
 
+![Olist E-commerce Analytics Dashboard](olist-ecommerce-analytics-dashboard.png)
 ## Tools & Technologies
 
 - **Microsoft Power BI** – Dashboard development and data visualization
